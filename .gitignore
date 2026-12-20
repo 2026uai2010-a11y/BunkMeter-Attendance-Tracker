@@ -1,0 +1,20 @@
+# Compiled C programs
+*.o
+*.out
+*.exe
+bunkmeter
+
+# Debug symbols and temporary files
+*.dSYM/
+*.tmp
+*.log
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-generated files
+.DS_Store
+Thumbs.db
